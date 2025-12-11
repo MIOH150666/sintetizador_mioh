@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MIOH PIANO</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="wrapper">
+
+    <header>
+        <h2>MIOH PIANO</h2>
+
+        <div class="column">
+            <span>Master Volume</span>
+            <input id="volumeSlider" type="range" min="0" max="1" value="0.5" step="any">
+        </div>
+
+        <div class="column">
+            <span>Show Keys</span>
+            <input id="showKeys" type="checkbox" checked>
+        </div>
+    </header>
+
+    <!-- Selección de oscilador -->
+    <div class="osc-selector">
+        <button class="osc-btn active" data-osc="1">Config OSC1</button>
+        <button class="osc-btn" data-osc="2">Config OSC2</button>
+    </div>
+
+    <!-- Botones de forma de onda -->
+    <div class="wave-controls">
+        <button class="wave-btn" data-wave="sine">Sine</button>
+        <button class="wave-btn" data-wave="square">Square</button>
+        <button class="wave-btn" data-wave="sawtooth">Saw</button>
+        <button class="wave-btn" data-wave="triangle">Triangle</button>
+    </div>
+
+    <!-- Levels -->
+    <div class="levels">
+        <div class="column">
+            <span>Nivel OSC1</span>
+            <input id="level1" type="range" min="0" max="1" value="0.7" step="any">
+        </div>
+        <div class="column">
+            <span>Nivel OSC2</span>
+            <input id="level2" type="range" min="0" max="1" value="0.7" step="any">
+        </div>
+    </div>
+
+    <!-- Octavas -->
+    <div class="octave-row">
+        <div class="column">
+            <span id="oct1Label">Octava OSC1 (Do1)</span>
+            <input id="octave1" type="range" min="1" max="7" value="1">
+        </div>
+
+        <div class="column">
+            <span id="oct2Label">Octava OSC2 (Do1)</span>
+            <input id="octave2" type="range" min="1" max="7" value="1">
+        </div>
+    </div>
+
+    <!-- Piano -->
+    <ul class="piano-keys">
+        <li class="key white" data-key="a"><span>a</span></li>
+        <li class="key black" data-key="w"><span>w</span></li>
+        <li class="key white" data-key="s"><span>s</span></li>
+        <li class="key black" data-key="e"><span>e</span></li>
+        <li class="key white" data-key="d"><span>d</span></li>
+        <li class="key white" data-key="f"><span>f</span></li>
+        <li class="key black" data-key="t"><span>t</span></li>
+        <li class="key white" data-key="g"><span>g</span></li>
+        <li class="key black" data-key="y"><span>y</span></li>
+        <li class="key white" data-key="h"><span>h</span></li>
+        <li class="key black" data-key="u"><span>u</span></li>
+        <li class="key white" data-key="j"><span>j</span></li>
+        <li class="key white" data-key="k"><span>k</span></li>
+        <li class="key black" data-key="o"><span>o</span></li>
+        <li class="key white" data-key="l"><span>l</span></li>
+        <li class="key black" data-key="p"><span>p</span></li>
+        <li class="key white" data-key="ñ"><span>ñ</span></li>
+    </ul>
+</div>
+</body>
+</html>
